@@ -1,0 +1,11 @@
+{
+  "name": "Note Pro",
+  "short_name": "Note Pro",
+  "description": "Violet and Black offline-first notes",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0b14",
+  "theme_color": "#0d0b14",
+  "icons": []
+}
